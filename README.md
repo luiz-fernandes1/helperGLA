@@ -1,2 +1,2 @@
-# siteBossPxg
-Um pequeno projeto para ajudar aqueles que não sabem quais pokemon usar para derrotar cada boss no jogo PXG.
+# siteHelperGLA
+Um pequeno projeto para ajudar aqueles que não sabem quais personagens usarem para cada conteudo no GLA.
